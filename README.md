@@ -11,3 +11,7 @@ sudo systemctl start vboxservice
 # Add modules to load at boot
 echo "vboxguest vboxsf vboxvideo" | sudo tee -a /etc/mkinitcpio.conf
 sudo mkinitcpio -p linux
+
+
+
+https://chat.deepseek.com/share/tx5y2meqwbt5k1no0y
